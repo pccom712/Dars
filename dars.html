@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=Б, initial-scale=1.0">
+    <title>Dars</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <h1>Assalomu alaykum</h1>
+    <ul>
+        <li><a href="#Video">Video va Audio</a></li>
+        <li><a href="#Formalar">Formalar</a></li>
+        <li><a href="#Table">Table</a></li>
+        <li><a href="#Rasm">Rasm</a></li>
+    </ul>
+            <hr>
+            <div id="Formalar"></div>
+            <form action="server.php" method="get"></form>
+            <input type="text" placeholder="Ismingizni kiriting" required><br><br>
+            <input type="tel" placeholder="Telefon raqamingiz" required><br><br>
+            <input type="email" placeholder="Email manzilingiz" required><br><br>
+            <input type="password" placeholder="Parol "keriting" required><br><br>
+            <input type="file" placeholder="Fayl tanlash" required><br><br>
+            <input type="checkbox" id="terms" required>
+            <label for="terms">Shartlarga roziman</label><br><br>
+            <select required>
+                <option value="0.1">Tanlang</option>
+                <option value="0.2">1</option>
+                <option value="0.3">2</option>
+                <option value="0.4">3</option>
+            </select>
+            <button type="submit">Yuborish</button><br><br>
+            <textarea placeholder="Xabar matni" required cols="40" rows="5"></textarea><br>
+            </div>
+            <hr>
+            <div id="Table">
+                <table border="1" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ism</th>
+                        <th>Yosh</th>
+                        <th>Shahar</th>
+                    </tr>
+                    <tr>
+                        <td>Ali</td>
+                        <td>25</td>
+                        <td>Toshkent</td>
+                    </tr>
+                </table>
+                <br>
+            </div>
+            <div id="Rasm">
+                <img src="./nature.png" alt="Tabiat rasmi" width="300">
+                <img src="./nature.png" id="photo">
+            </div>
+            <hr>
+            <div id="Video"></div>
+            <video src="https://www.w3schools.com/Html/mov_bbb.mp4" controls>Video yuklanmadi</video><br><br>
+            <audio src="https://www.w3schools.com/html/horse.ogg" controls>Audio yuklanmadi</audio>
+        </div>
+        
+</body>
+</html>
